@@ -1,0 +1,3 @@
+C:/Users/Katy/CLionProjects/Lab2OG/cmake-build-debug/CMakeFiles/Lab2OG.dir
+C:/Users/Katy/CLionProjects/Lab2OG/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Katy/CLionProjects/Lab2OG/cmake-build-debug/CMakeFiles/rebuild_cache.dir
